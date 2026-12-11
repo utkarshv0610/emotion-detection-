@@ -1,0 +1,13 @@
+Build and improve the existing project in this folder: "Emotion Detection from Text Using AI".
+
+First inspect app.py and README.md. Preserve the core project objective and the seven
+emotion categories: Joy, Sadness, Anger, Fear, Surprise, Disgust and Neutral. The application
+must use the Hugging Face multi-label emotion model already specified in app.py, not a
+positive/negative-only sentiment classifier.
+
+Run the Streamlit application, inspect it in the browser, fix runtime errors, and improve
+the interface into a polished academic mini-project dashboard. Keep the interface responsive.
+Verify single-text analysis, batch analysis, confidence chart and CSV export. Add clear
+loading and error states. Do not invent model accuracy or claim clinical reliability.
+Document installation and execution steps in README.md. Do not replace the model or
+remove features unless a real compatibility issue requires it; explain any such change.
